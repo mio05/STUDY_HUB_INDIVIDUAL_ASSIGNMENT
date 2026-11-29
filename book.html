@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyHub | Book a Space</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-dashboard">
+
+    <!-- Top Responsive Navigation Bar -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="dashboard.html">
+                <div class="bg-warning p-2 rounded-3 me-2 text-dark d-flex justify-content-center align-items-center" style="width: 40px; height: 40px;">
+                    <i class="bi bi-bank2 fs-5"></i>
+                </div>
+                <div>
+                    <span class="fw-bold d-block lh-1">
+                        StudyHub <span class="badge bg-warning text-dark ms-1" style="font-size: 0.65rem;">UiTM Machang</span>
+                    </span>
+                    <small class="text-secondary d-none d-sm-block" style="font-size: 0.7rem;">Perpustakaan Tengku Anis & Academic Spaces</small>
+                </div>
+            </a>
+
+            <!-- Mobile Hamburger Button -->
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Collapsible Links -->
+            <div class="collapse navbar-collapse mt-3 mt-lg-0" id="mainNavbar">
+                <ul class="navbar-nav mx-auto gap-1 gap-lg-2">
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fw-semibold px-3" href="dashboard.html">
+                            <i class="bi bi-grid-1x2 me-1"></i> Dashboard
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fw-semibold px-3" href="spaces.html">
+                            <i class="bi bi-door-open me-1"></i> Study Spaces
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fw-semibold px-3" href="reservations.html">
+                            <i class="bi bi-calendar-check me-1"></i> Reservations Log
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark fw-semibold px-3" href="rules.html">
+                            <i class="bi bi-info-circle me-1"></i> PTA SOP & Rules
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0 pt-2 pt-lg-0 border-top border-lg-0">
+                    <a href="book.html" class="btn btn-warning fw-bold rounded-3 px-3 w-100 w-lg-auto">
+                        <i class="bi bi-plus-lg"></i> Book Space
+                    </a>
+                    <a href="index.html" class="btn btn-light border text-secondary" title="Log Out">
+                        <i class="bi bi-power"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Booking Form -->
+    <div class="container py-4 py-md-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-7">
+                <div class="card border shadow-sm rounded-4 p-4 p-md-5 bg-white">
+                    <span class="badge bg-warning text-dark mb-2" style="width: fit-content;">New Reservation</span>
+                    <h3 class="fw-bold mb-1">Book a Study Space</h3>
+                    <p class="text-secondary small mb-4">Complete the form below to reserve a room at Perpustakaan Tengku Anis or Kompleks Akademik.</p>
+
+                    <form action="reservations.html">
+                        <div class="mb-3">
+                            <label class="form-label fw-bold small text-secondary">SELECT STUDY SPACE</label>
+                            <select name="space_id" class="form-select bg-light" required>
+                                <option value="" selected disabled>Choose a room...</option>
+                                <option value="PTA-DR1">PTA Discussion Room 1 (6 Pax)</option>
+                                <option value="PTA-DR2">PTA Discussion Room 2 (8 Pax)</option>
+                                <option value="PTA-LCP">PTA Learning Commons Pod (6 Pax)</option>
+                                <option value="PTA-RWR1">PTA Research Carrel Pod 01 (1 Pax)</option>
+                                <option value="KPPIM-HUB">KPPIM Smart Innovation Lab (12 Pax)</option>
+                            </select>
+                        </div>
+
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold small text-secondary">BOOKING DATE</label>
+                                <input type="date" name="booking_date" class="form-control bg-light" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold small text-secondary">TIME SLOT</label>
+                                <select name="time_slot" class="form-select bg-light" required>
+                                    <option value="08:00 AM - 10:00 AM">08:00 AM - 10:00 AM</option>
+                                    <option value="10:00 AM - 12:00 PM">10:00 AM - 12:00 PM</option>
+                                    <option value="02:00 PM - 04:00 PM">02:00 PM - 04:00 PM</option>
+                                    <option value="04:00 PM - 06:00 PM">04:00 PM - 06:00 PM</option>
+                                    <option value="08:00 PM - 10:00 PM">08:00 PM - 10:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold small text-secondary">COURSE CODE</label>
+                                <input type="text" name="course_code" class="form-control bg-light" placeholder="e.g. IMS566" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold small text-secondary">NUMBER OF STUDENTS</label>
+                                <input type="number" name="pax" class="form-control bg-light" min="1" max="12" value="4" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-bold small text-secondary">PURPOSE OF DISCUSSION</label>
+                            <textarea name="purpose" class="form-control bg-light" rows="3" placeholder="e.g. Group project discussion and presentation practice" required></textarea>
+                        </div>
+
+                        <div class="d-flex gap-2">
+                            <a href="spaces.html" class="btn btn-light border fw-semibold w-50 py-2 rounded-3">Cancel</a>
+                            <button type="submit" class="btn btn-purple fw-bold w-50 py-2 rounded-3">
+                                <i class="bi bi-check-circle me-1"></i> Confirm Booking
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
