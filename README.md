@@ -9,7 +9,7 @@ The system allows students to browse available study rooms, view real-time occup
 
 ## 2. Student Information
 * **Name:** Muhammad Aiman Daniel bin Mohd Syazwan
-* **Program:** Bachelor of Information Science (Hons.) Information Systems Management (CDIM244)
+* **Program:** Bachelor of Information Science (Hons.) Information Systems Management (SI2624B)
 * **Campus:** UiTM Cawangan Kelantan, Kampus Machang
 * **Course:** IMS566 – Advanced Web Design Development and Content Management
 
